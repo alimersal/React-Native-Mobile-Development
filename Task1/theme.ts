@@ -1,0 +1,20 @@
+// Nordic Frost & Indigo-Sky theme tokens
+export const colors = {
+  background: '#F3F6FC',
+  surface: '#FFFFFF',
+  surfaceElevated: '#EEF2FF',
+  border: '#E2E8F0',
+  borderHighlight: '#C7D2FE',
+  accent: '#4F46E5',
+  accentSecondary: '#0EA5E9',
+  accentSoft: '#EEF2FF',
+  chipBg: '#F8FAFC',
+  statusOnline: '#10B981',
+  statusBusy: '#F59E0B',
+  textPrimary: '#0F172A',
+  textSecondary: '#64748B',
+  orbIndigo: '#E0E7FF',
+  orbTeal: '#CCFBF1',
+  orbSky: '#E0F2FE',
+  shadow: '#0F172A',
+};
