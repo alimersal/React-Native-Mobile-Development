@@ -1,119 +1,207 @@
-1<div align="center">
+<div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A7BB3,50:10A2C4,100:0AC5CF&height=210&section=header&text=Sign%20Up%20UI%20App&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=React%20Native%20%E2%80%A2%20Expo%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Live%20Form%20Validation&descAlignY=62&descSize=17" width="100%" alt="Sign Up UI App Header" />
+<img src="assets/hero-banner.svg" alt="Sign Up UI App Banner" width="100%" />
 
-<!-- Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=119CA4&center=true&vCenter=true&width=640&lines=%E2%9C%A8+Modern+Gradient+Sign+Up+Screen+in+React+Native;%F0%9F%9B%A1%EF%B8%8F+Real-time+Email+%26+Password+Match+Validation;%F0%9F%93%B1+Built+with+Expo+SDK+58%2C+TypeScript+%26+Linear+Gradient" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=⚡+Crafted+with+React+Native+%2B+Expo+SDK+58;🛡️+Instant+Email%2C+Password+%26+Match+Validation;🌐+Live+GitHub+User+API+Powered+by+Axios;🎨+Reusable+Themed+Components+in+TypeScript" alt="Typing SVG" />
 </a>
 
-<br />
+<img src="https://img.shields.io/badge/React_Native-0.88-061826?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-SDK_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/TypeScript-6.0-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Axios-1.22-0E8FB8?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+<img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-0AC5CF?style=for-the-badge" alt="Platforms" />
 
-<!-- Tech Stack Badges -->
-![React Native](https://img.shields.io/badge/React_Native-0.88-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-SDK_58-000020?style=for-the-badge&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-10A2C4?style=for-the-badge)
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 </div>
 
----
-
-## ✨ Overview
-
-A clean, modern **Sign Up** mobile & web screen built with **React Native (Expo)** and **TypeScript**.  
-Designed with a vibrant cyan-to-blue gradient backdrop, a soft-gradient rounded card, pill-shaped inputs, and real-time form validation.
-
----
-
-## 🎨 UI Preview
+## 📑 Table of Contents
 
 <div align="center">
-  <img src="./assets/preview.jpg" alt="Sign Up Screen Design" width="280" />
+
+| № | Section | Description | Jump |
+|:-:|:--------|:------------|:----:|
+| 01 | 📌 Overview | Purpose, highlights &amp; core capabilities | [Go ↗](#-overview) |
+| 02 | 🖼️ App Showcase | Interactive screen gallery &amp; UI breakdown | [Go ↗](#️-app-showcase) |
+| 03 | 🛡️ Validation &amp; API | Form rules &amp; GitHub REST integration | [Go ↗](#️-validation--api) |
+| 04 | 🚀 Quick Start | Install, run &amp; type-check in seconds | [Go ↗](#-quick-start) |
+| 05 | 🛠️ Tech Stack | Core frameworks, libraries &amp; tooling | [Go ↗](#️-tech-stack) |
+| 06 | 📁 Project Structure | Clean modular file organization | [Go ↗](#-project-structure) |
+| 07 | 👤 Author | Profile &amp; social links | [Go ↗](#-author) |
+
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
-## 🚀 Key Features
+## 📌 Overview
 
-- 🌈 **Gradient Backdrop & Card**: Smooth `expo-linear-gradient` background (`#0A7BB3` → `#10A2C4` → `#088EBB`) with a soft off-white-to-white card.
-- 💊 **Pill-Shaped Inputs**: Clean, rounded input fields (`e-mail`, `password`, `repeat password`) with subtle elevation shadows.
-- 🛡️ **Real-Time Validation**:
-  - **Email**: Required check + valid email format (`/^[^\s@]+@[^\s@]+\.[^\s@]+$/`).
-  - **Password**: Required check + minimum **6 characters**.
-  - **Repeat Password**: Must **match** the password field (`Passwords do not match.`).
-- ⚡ **Smart Error Feedback**: Validates on blur and submit, updating live as the user corrects input.
-- 📜 **Interactive License Modal**: Tapping **Read User License Agreement** opens a clean modal dialog.
-- 📱 **Cross-Platform**: Runs seamlessly on **Android**, **iOS**, and **Web** (`react-native-web`).
+> 🚀 **Sign Up UI App** — A cross-platform **React Native (Expo SDK 58)** app featuring a modern gradient sign-up form, real-time validation, an interactive license modal, and a live **GitHub User API** demo powered by **Axios**.
 
----
+- 🎨 **Modern Gradient UI** — Multi-stop `expo-linear-gradient` canvas, soft card & pill inputs (`theme.ts`).
+- 🧩 **Reusable Components** — Clean, typed `Button` & `Input` components across `Android`, `iOS` & `Web`.
+- 🛡️ **Live Validation** — Instant email, password length & match checks on blur and submit.
+- 🌐 **Axios Networking** — Fetches `api.github.com/users/{id}` with loading, error & retry states.
 
-## 🛡️ Validation Rules
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
-| Field | Rule | Error Message |
-| :--- | :--- | :--- |
-| 📧 **e-mail** | Non-empty & valid format | `Please enter a valid e-mail address.` |
-| 🔒 **password** | Non-empty & `>= 6` chars | `Password must be at least 6 characters.` |
-| 🔁 **repeat password** | Non-empty & matches `password` | `Passwords do not match.` |
+## 🖼️ App Showcase
 
----
+<div align="center">
 
-## 🛠️ Getting Started
+<table>
+  <tr>
+    <th align="center" width="33%">📝 Sign Up Screen</th>
+    <th align="center" width="33%">📜 License Modal</th>
+    <th align="center" width="33%">🌐 GitHub API Demo</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="assets/signup-screen.png" alt="Sign Up Screen" width="260" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="assets/license-modal.png" alt="User License Agreement Modal" width="260" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="assets/networking-demo-screen.png" alt="GitHub User API Demo Screen" width="260" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><code>Linear Gradient</code> <code>Validation</code></td>
+    <td align="center"><code>Modal</code> <code>Fade Animation</code></td>
+    <td align="center"><code>Axios</code> <code>Loading / Retry</code></td>
+  </tr>
+</table>
 
-### 1️⃣ Install Dependencies
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="Divider" />
+
+## 🛡️ Validation & API
+
+<div align="center">
+
+<table>
+  <tr>
+    <th align="left" width="55%">✅ Form Validation · <a href="./utils/validation.ts"><code>utils/validation.ts</code></a></th>
+    <th align="left" width="45%">🌐 GitHub API · <a href="./services/api.ts"><code>services/api.ts</code></a></th>
+  </tr>
+  <tr>
+    <td valign="top">
+
+- 📧 **e-mail** — Valid email format (`Please enter a valid e-mail address.`)
+- 🔒 **password** — Minimum **6 chars** (`Password must be at least 6 characters.`)
+- 🔁 **repeat password** — Must match (`Passwords do not match.`)
+- ⚡ Triggers live on **blur**, **change**, and **submit**.
+
+    </td>
+    <td valign="top">
+
+- 🔗 **Base URL:** `https://api.github.com`
+- 📡 **Endpoint:** `GET /users/{userId}`
+- ⏱️ **Timeout:** `10,000 ms`
+- 🔁 **UX States:** Loading · Typed `ApiError` · Retry
+
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="Divider" />
+
+## 🚀 Quick Start
 
 ```bash
-cd signup-app
+# 1. Install dependencies
 npm install
-```
 
-### 2️⃣ Run the App
+# 2. Start Expo dev server
+npm start
 
-```bash
-# 🌐 Run on Web
-npm run web
+# 3. Launch on your target platform
+npm run web       # Browser preview
+npm run android   # Android emulator or device
+npm run ios       # iOS simulator (macOS)
 
-# 🤖 Run on Android
-npm run android
-
-# 🍎 Run on iOS (macOS)
-npm run ios
-
-# 🚀 Start Expo Dev Server
-npx expo start
-```
-
-### 3️⃣ Type Check
-
-```bash
-cd signup-app
+# 4. Verify TypeScript types
 npx tsc --noEmit
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
-## 📁 Folder Structure
-
-```text
-.
-├── 📄 README.md                       # Project documentation
-├── 🖼️ Screenshot 2026-12-06 215900.png # Reference UI design
-└── 📁 signup-app/                     # Expo React Native application
-    ├── 📄 App.tsx                     # Sign Up UI, gradients, validation & modal
-    ├── 📄 AGENTS.md                   # Development & Expo guidelines
-    ├── 📄 README.md                   # App-level documentation
-    ├── 📄 package.json                # Dependencies & scripts
-    └── 📄 tsconfig.json               # TypeScript configuration
-```
-
----
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0AC5CF,50:10A2C4,100:0A7BB3&height=120&section=footer" width="100%" alt="Footer Wave" />
+![React Native](https://img.shields.io/badge/React_Native-0.88-061826?style=for-the-badge&logo=react&logoColor=22D3EE)
+![Expo](https://img.shields.io/badge/Expo-SDK_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.0-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-19.3-0E8FB8?style=for-the-badge&logo=react&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-1.22-0AC5CF?style=for-the-badge&logo=axios&logoColor=white)
+![Expo Linear Gradient](https://img.shields.io/badge/Linear_Gradient-Expo-0A7BB3?style=for-the-badge&logo=expo&logoColor=white)
+![React Native Web](https://img.shields.io/badge/React_Native_Web-0.21-1486E4?style=for-the-badge&logo=react&logoColor=white)
 
-Made with 💙 using **React Native & Expo**
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="Divider" />
+
+## 📁 Project Structure
+
+```text
+📦 signup-app/
+│
+├── 📂 assets/
+│   ├── 🎨 hero-banner.svg            ← Animated dark-ocean hero with phone preview
+│   ├── ✨ divider.svg                ← Glowing neon-cyan section divider
+│   ├── 👤 author-avatar.svg          ← Counter-rotating monogram emblem
+│   ├── 🌊 footer-banner.svg          ← Animated aurora wave footer
+│   ├── 🖼️ signup-screen.png          ← Sign Up UI screenshot
+│   ├── 🖼️ license-modal.png          ← License Agreement modal screenshot
+│   └── 🖼️ networking-demo-screen.png ← GitHub User API demo screenshot
+│
+├── 📂 components/
+│   ├── Button.tsx                    ← Reusable gradient & secondary button
+│   └── Input.tsx                     ← Pill-shaped input with live error state
+│
+├── 📂 services/
+│   └── api.ts                        ← Typed Axios client & GitHub API fetcher
+│
+├── 📂 utils/
+│   └── validation.ts                 ← Email, password & match validators
+│
+├── 📄 App.tsx                        ← Main Sign Up screen & license modal
+├── 📄 NetworkingScreen.tsx           ← GitHub User API networking screen
+├── 📄 theme.ts                       ← Design tokens (colors, spacing, shadows)
+├── 📄 app.json                       ← Expo app configuration
+├── 📄 package.json                   ← Dependencies & npm scripts
+├── 📄 tsconfig.json                  ← TypeScript compiler options
+└── 📄 README.md                      ← Project documentation
+```
+
+<img src="assets/divider.svg" width="100%" alt="Divider" />
+
+## 👤 Author
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="170">
+      <img src="assets/author-avatar.svg" width="136" alt="Ali Mersal" />
+    </td>
+    <td align="left" valign="middle">
+      <h3>👋 Ali Mersal</h3>
+      <p><strong>Mobile &amp; Cross-Platform Developer</strong> &nbsp;·&nbsp; <code>React Native</code> · <code>Expo</code> · <code>TypeScript</code></p>
+      <p><em>"Great mobile UI isn't just about how it looks — it's about how effortless every tap feels."</em></p>
+      <p>
+        <a href="https://www.linkedin.com/in/ali-mersal-7116641bb/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="https://github.com/alimersal"><img src="https://img.shields.io/badge/GitHub-Explore_Projects-061826?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/footer-banner.svg" alt="Footer Banner" width="100%" />
 
 </div>

@@ -1,0 +1,36 @@
+<svg width="1200" height="16" viewBox="0 0 1200 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#061826" stop-opacity="0" />
+      <stop offset="18%" stop-color="#0A7BB3" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#1486E4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#061826" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="divGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="divClip">
+      <rect x="80" y="7" width="1040" height="2" rx="1" />
+    </clipPath>
+  </defs>
+
+  <!-- Minimal Sleek Line -->
+  <rect x="80" y="7" width="1040" height="2" rx="1" fill="url(#divLine)" />
+
+  <!-- Subtle Traveling Shimmer -->
+  <g clip-path="url(#divClip)">
+    <rect x="-140" y="7" width="140" height="2" rx="1" fill="url(#divGlow)">
+      <animate attributeName="x" values="-140;1200" dur="3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Center Micro Dot -->
+  <circle cx="600" cy="8" r="3" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+</svg>

@@ -1,0 +1,72 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061826" />
+      <stop offset="50%" stop-color="#0A3A5C" />
+      <stop offset="100%" stop-color="#0B7BA3">
+        <animate attributeName="stop-color" values="#0B7BA3;#0E8FB8;#0B7BA3" dur="9s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1486E4" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0AC5CF" stop-opacity="0.32" />
+    </linearGradient>
+
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0AC5CF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.26" />
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect width="1200" height="120" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <!-- Base Gradient -->
+    <rect width="1200" height="120" fill="url(#fBg)" />
+
+    <!-- Compact Bottom Waves -->
+    <path d="M0,92 C260,76 520,108 780,90 C980,76 1110,100 1200,88 L1200,120 L0,120 Z" fill="url(#fWave1)">
+      <animate attributeName="d"
+        values="M0,92 C260,76 520,108 780,90 C980,76 1110,100 1200,88 L1200,120 L0,120 Z;
+                M0,86 C280,104 540,76 800,96 C990,108 1120,80 1200,92 L1200,120 L0,120 Z;
+                M0,92 C260,76 520,108 780,90 C980,76 1110,100 1200,88 L1200,120 L0,120 Z"
+        dur="8.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,100 C300,112 600,86 900,102 C1050,110 1140,94 1200,100 L1200,120 L0,120 Z" fill="url(#fWave2)">
+      <animate attributeName="d"
+        values="M0,100 C300,112 600,86 900,102 C1050,110 1140,94 1200,100 L1200,120 L0,120 Z;
+                M0,104 C280,88 580,112 880,94 C1040,86 1130,106 1200,100 L1200,120 L0,120 Z;
+                M0,100 C300,112 600,86 900,102 C1050,110 1140,94 1200,100 L1200,120 L0,120 Z"
+        dur="7s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Floating Particles -->
+    <circle cx="150" cy="46" r="2.5" fill="#67E8F9" fill-opacity="0.6">
+      <animate attributeName="cy" values="46;32;46" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="290" cy="78" r="2" fill="#FFFFFF" fill-opacity="0.4">
+      <animate attributeName="cy" values="78;62;78" dur="5.0s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="42" r="2.5" fill="#38BDF8" fill-opacity="0.6">
+      <animate attributeName="cy" values="42;28;42" dur="4.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1065" cy="72" r="2" fill="#67E8F9" fill-opacity="0.55">
+      <animate attributeName="cy" values="72;56;72" dur="5.3s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Centered Footer Copy -->
+    <text x="600" y="54" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.3">
+      Thanks for checking out Sign Up UI App 💙
+    </text>
+    <text x="600" y="82" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0.4">
+      Built by Ali Mersal  •  If you found this helpful, consider leaving a ⭐
+    </text>
+
+    <!-- Border Stroke -->
+    <rect x="1" y="1" width="1198" height="118" rx="19" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" />
+  </g>
+</svg>

@@ -1,0 +1,165 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061826" />
+      <stop offset="48%" stop-color="#0A3A5C" />
+      <stop offset="100%" stop-color="#0B7BA3">
+        <animate attributeName="stop-color" values="#0B7BA3;#0E8FB8;#0B7BA3" dur="9s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="auroraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auroraBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E0F7FF" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1486E4" />
+      <stop offset="100%" stop-color="#0AC5CF" />
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="phoneShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020C14" flood-opacity="0.55" />
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect width="1200" height="320" rx="26" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Deep Ocean Gradient -->
+    <rect width="1200" height="320" fill="url(#heroBg)" />
+
+    <!-- Subtle Tech Grid -->
+    <g stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="64" x2="1200" y2="64" />
+      <line x1="0" y1="128" x2="1200" y2="128" />
+      <line x1="0" y1="192" x2="1200" y2="192" />
+      <line x1="0" y1="256" x2="1200" y2="256" />
+      <line x1="150" y1="0" x2="150" y2="320" />
+      <line x1="300" y1="0" x2="300" y2="320" />
+      <line x1="450" y1="0" x2="450" y2="320" />
+      <line x1="600" y1="0" x2="600" y2="320" />
+      <line x1="750" y1="0" x2="750" y2="320" />
+      <line x1="900" y1="0" x2="900" y2="320" />
+      <line x1="1050" y1="0" x2="1050" y2="320" />
+    </g>
+
+    <!-- Animated Aurora Orbs -->
+    <circle cx="960" cy="145" r="240" fill="url(#auroraCyan)">
+      <animate attributeName="r" values="220;265;220" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="220" cy="40" r="210" fill="url(#auroraBlue)">
+      <animate attributeName="cx" values="200;280;200" dur="10s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle Light Sweep -->
+    <rect x="-420" y="0" width="340" height="320" fill="url(#sweep)" transform="skewX(-22)">
+      <animate attributeName="x" values="-420;1620" dur="7s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Floating Particles -->
+    <circle cx="790" cy="70" r="3" fill="#67E8F9" fill-opacity="0.7">
+      <animate attributeName="cy" values="70;52;70" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1115" cy="96" r="4" fill="#E0F7FF" fill-opacity="0.55">
+      <animate attributeName="cy" values="96;76;96" dur="5.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="815" cy="245" r="3.5" fill="#38BDF8" fill-opacity="0.65">
+      <animate attributeName="cy" values="245;226;245" dur="4.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1135" cy="235" r="2.5" fill="#67E8F9" fill-opacity="0.8">
+      <animate attributeName="cy" values="235;216;235" dur="3.9s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Bottom Flowing Wave -->
+    <path d="M0,278 C240,248 480,308 740,272 C950,244 1090,292 1200,268 L1200,320 L0,320 Z" fill="#0AC5CF" fill-opacity="0.16">
+      <animate attributeName="d"
+        values="M0,278 C240,248 480,308 740,272 C950,244 1090,292 1200,268 L1200,320 L0,320 Z;
+                M0,266 C260,298 500,244 760,282 C960,308 1100,254 1200,276 L1200,320 L0,320 Z;
+                M0,278 C240,248 480,308 740,272 C950,244 1090,292 1200,268 L1200,320 L0,320 Z"
+        dur="9s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Left Content Block (Left-Aligned & Vertically Centered) -->
+    <g transform="translate(72, 32)">
+      <!-- Main Title -->
+      <text x="0" y="84" fill="url(#titleGrad)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="0.4">
+        Sign Up UI App
+      </text>
+
+      <!-- Concise Value Prop -->
+      <text x="0" y="122" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">
+        Modern React Native onboarding UI with live validation,
+      </text>
+      <text x="0" y="150" fill="#CBD5E1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">
+        interactive modal flows &amp; typed Axios GitHub API demo.
+      </text>
+
+      <!-- Feature Chips -->
+      <g transform="translate(0, 178)">
+        <rect x="0" y="0" width="142" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+        <text x="71" y="21" text-anchor="middle" fill="#F0F9FF" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">🛡 Live Validation</text>
+
+        <rect x="154" y="0" width="136" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+        <text x="222" y="21" text-anchor="middle" fill="#F0F9FF" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">🌐 GitHub API</text>
+
+        <rect x="302" y="0" width="138" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+        <text x="371" y="21" text-anchor="middle" fill="#F0F9FF" font-family="Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">📘 TypeScript</text>
+      </g>
+    </g>
+
+    <!-- Right Stylized Floating Phone Preview -->
+    <g transform="translate(888, 34)" filter="url(#phoneShadow)">
+      <animateTransform attributeName="transform" type="translate" values="888 34; 888 26; 888 34" dur="5.5s" repeatCount="indefinite" />
+
+      <!-- Phone Outer Frame -->
+      <rect x="0" y="0" width="184" height="252" rx="28" fill="#0B1929" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" />
+      <!-- Screen Area -->
+      <rect x="10" y="10" width="164" height="232" rx="20" fill="#F1F5F9" />
+      <!-- Top Notch -->
+      <rect x="64" y="15" width="56" height="6" rx="3" fill="#CBD5E1" />
+
+      <!-- Mock Sign Up Card Content -->
+      <text x="92" y="54" text-anchor="middle" fill="#119CA4" font-family="Segoe UI, Roboto, sans-serif" font-size="20" font-weight="800">Sign Up</text>
+
+      <!-- Input Pills -->
+      <rect x="24" y="72" width="136" height="26" rx="13" fill="#E2E8F0" />
+      <text x="38" y="89" fill="#64748B" font-family="Segoe UI, Roboto, sans-serif" font-size="10">e-mail</text>
+
+      <rect x="24" y="108" width="136" height="26" rx="13" fill="#E2E8F0" />
+      <text x="38" y="125" fill="#64748B" font-family="Segoe UI, Roboto, sans-serif" font-size="10">password</text>
+
+      <rect x="24" y="144" width="136" height="26" rx="13" fill="#E2E8F0" />
+      <text x="38" y="161" fill="#64748B" font-family="Segoe UI, Roboto, sans-serif" font-size="10">repeat password</text>
+
+      <!-- Gradient Sign Up Button -->
+      <rect x="24" y="182" width="136" height="28" rx="14" fill="url(#btnGrad)" />
+      <text x="92" y="200" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700">Sign up</text>
+
+      <!-- Bottom Link -->
+      <text x="92" y="228" text-anchor="middle" fill="#119CA4" font-family="Segoe UI, Roboto, sans-serif" font-size="8" font-weight="600">User License Agreement</text>
+    </g>
+
+    <!-- Border Stroke -->
+    <rect x="1" y="1" width="1198" height="318" rx="25" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" />
+  </g>
+</svg>

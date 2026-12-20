@@ -4,55 +4,19 @@ import {
   Modal,
   Platform,
   Pressable,
-  SafeAreaView,
-  ScrollView,
   StyleSheet,
   Text,
-  TextInput,
-  TouchableOpacity,
   View,
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
-
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+import NetworkingScreen from './NetworkingScreen';
+import { Button } from './components/Button';
+import { Input } from './components/Input';
+import { validateForm } from './utils/validation';
+import { colors, spacing, fontSize, shadows } from './theme';
 
 type FieldName = 'email' | 'password' | 'repeatPassword';
-
-interface FormErrors {
-  email?: string;
-  password?: string;
-  repeatPassword?: string;
-}
-
-function validateForm(
-  email: string,
-  password: string,
-  repeatPassword: string
-): FormErrors {
-  const errors: FormErrors = {};
-  const trimmedEmail = email.trim();
-
-  if (!trimmedEmail) {
-    errors.email = 'Please enter your e-mail address.';
-  } else if (!EMAIL_REGEX.test(trimmedEmail)) {
-    errors.email = 'Please enter a valid e-mail address.';
-  }
-
-  if (!password) {
-    errors.password = 'Please enter a password.';
-  } else if (password.length < 6) {
-    errors.password = 'Password must be at least 6 characters.';
-  }
-
-  if (!repeatPassword) {
-    errors.repeatPassword = 'Please repeat your password.';
-  } else if (repeatPassword !== password) {
-    errors.repeatPassword = 'Passwords do not match.';
-  }
-
-  return errors;
-}
 
 export default function App() {
   const [email, setEmail] = useState('');
@@ -66,14 +30,14 @@ export default function App() {
   const [submitted, setSubmitted] = useState(false);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [licenseVisible, setLicenseVisible] = useState(false);
+  const [showNetworking, setShowNetworking] = useState(false);
 
   const errors = useMemo(
     () => validateForm(email, password, repeatPassword),
     [email, password, repeatPassword]
   );
 
-  const showError = (field: FieldName) =>
-    (touched[field] || submitted) && Boolean(errors[field]);
+  const isFormValid = Object.keys(errors).length === 0;
 
   const handleBlur = (field: FieldName) => {
     setTouched((prev) => ({ ...prev, [field]: true }));
@@ -84,155 +48,123 @@ export default function App() {
     setTouched({ email: true, password: true, repeatPassword: true });
     setSuccessMessage(null);
 
-    if (Object.keys(errors).length > 0) {
-      return;
-    }
+    if (!isFormValid) return;
 
     setSuccessMessage(`Account created for ${email.trim()}`);
+    
+    setTimeout(() => {
+      setEmail('');
+      setPassword('');
+      setRepeatPassword('');
+      setSubmitted(false);
+      setTouched({ email: false, password: false, repeatPassword: false });
+      setSuccessMessage(null);
+    }, 2500);
   };
 
+  if (showNetworking) {
+    return <NetworkingScreen onBack={() => setShowNetworking(false)} />;
+  }
+
   return (
-    <LinearGradient
-      colors={['#0A7BB3', '#10A2C4', '#088EBB']}
-      start={{ x: 0, y: 0 }}
-      end={{ x: 1, y: 1 }}
-      style={styles.outerBackground}
-    >
+    <View style={styles.container}>
       <StatusBar style="light" />
-      <SafeAreaView style={styles.safeArea}>
+      <LinearGradient
+        colors={colors.primary.gradient}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 1 }}
+        style={styles.background}
+      >
         <KeyboardAvoidingView
           behavior={Platform.OS === 'ios' ? 'padding' : undefined}
           style={styles.keyboardView}
         >
-          <ScrollView
-            contentContainerStyle={styles.scrollContent}
-            keyboardShouldPersistTaps="handled"
-            showsVerticalScrollIndicator={false}
-          >
+          <View style={styles.content}>
             <LinearGradient
-              colors={['#DDE3E7', '#EAEFF2', '#FFFFFF', '#FFFFFF']}
+              colors={colors.card.gradient}
               locations={[0, 0.35, 0.7, 1]}
               style={styles.card}
             >
-              <View style={styles.topSection}>
-                <Text style={styles.title}>Sign Up</Text>
+              <Text style={styles.title}>Sign Up</Text>
 
-                <View style={styles.formGroup}>
-                  <View style={styles.fieldWrapper}>
-                    <TextInput
-                      value={email}
-                      onChangeText={(text) => {
-                        setEmail(text);
-                        setSuccessMessage(null);
-                      }}
-                      onBlur={() => handleBlur('email')}
-                      placeholder="e-mail"
-                      placeholderTextColor="#8B9199"
-                      keyboardType="email-address"
-                      autoCapitalize="none"
-                      autoCorrect={false}
-                      textContentType="emailAddress"
-                      style={[
-                        styles.input,
-                        showError('email') && styles.inputError,
-                      ]}
-                      accessibilityLabel="e-mail"
-                    />
-                    {showError('email') && (
-                      <Text style={styles.errorText}>{errors.email}</Text>
-                    )}
-                  </View>
+              <View style={styles.formGroup}>
+                <Input
+                  value={email}
+                  onChangeText={(text) => {
+                    setEmail(text);
+                    setSuccessMessage(null);
+                  }}
+                  onBlur={() => handleBlur('email')}
+                  placeholder="e-mail"
+                  keyboardType="email-address"
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  textContentType="emailAddress"
+                  error={errors.email}
+                  touched={touched.email || submitted}
+                />
 
-                  <View style={styles.fieldWrapper}>
-                    <TextInput
-                      value={password}
-                      onChangeText={(text) => {
-                        setPassword(text);
-                        setSuccessMessage(null);
-                      }}
-                      onBlur={() => handleBlur('password')}
-                      placeholder="password"
-                      placeholderTextColor="#8B9199"
-                      secureTextEntry
-                      autoCapitalize="none"
-                      textContentType="newPassword"
-                      style={[
-                        styles.input,
-                        showError('password') && styles.inputError,
-                      ]}
-                      accessibilityLabel="password"
-                    />
-                    {showError('password') && (
-                      <Text style={styles.errorText}>{errors.password}</Text>
-                    )}
-                  </View>
+                <Input
+                  value={password}
+                  onChangeText={(text) => {
+                    setPassword(text);
+                    setSuccessMessage(null);
+                  }}
+                  onBlur={() => handleBlur('password')}
+                  placeholder="password"
+                  secureTextEntry
+                  autoCapitalize="none"
+                  textContentType="newPassword"
+                  error={errors.password}
+                  touched={touched.password || submitted}
+                />
 
-                  <View style={styles.fieldWrapper}>
-                    <TextInput
-                      value={repeatPassword}
-                      onChangeText={(text) => {
-                        setRepeatPassword(text);
-                        setSuccessMessage(null);
-                      }}
-                      onBlur={() => handleBlur('repeatPassword')}
-                      placeholder="repeat password"
-                      placeholderTextColor="#8B9199"
-                      secureTextEntry
-                      autoCapitalize="none"
-                      textContentType="newPassword"
-                      style={[
-                        styles.input,
-                        showError('repeatPassword') && styles.inputError,
-                      ]}
-                      accessibilityLabel="repeat password"
-                    />
-                    {showError('repeatPassword') && (
-                      <Text style={styles.errorText}>
-                        {errors.repeatPassword}
-                      </Text>
-                    )}
-                  </View>
+                <Input
+                  value={repeatPassword}
+                  onChangeText={(text) => {
+                    setRepeatPassword(text);
+                    setSuccessMessage(null);
+                  }}
+                  onBlur={() => handleBlur('repeatPassword')}
+                  placeholder="repeat password"
+                  secureTextEntry
+                  autoCapitalize="none"
+                  textContentType="newPassword"
+                  error={errors.repeatPassword}
+                  touched={touched.repeatPassword || submitted}
+                />
+              </View>
+
+              {successMessage && (
+                <View style={styles.successBanner}>
+                  <Text style={styles.successText}>{successMessage}</Text>
                 </View>
+              )}
 
-                {successMessage && (
-                  <View style={styles.successBanner}>
-                    <Text style={styles.successText}>{successMessage}</Text>
-                  </View>
-                )}
-              </View>
+              <Button
+                title="Sign up"
+                onPress={handleSignUp}
+                disabled={submitted && !isFormValid}
+              />
 
-              <View style={styles.bottomSection}>
-                <TouchableOpacity
-                  activeOpacity={0.85}
-                  onPress={handleSignUp}
-                  style={styles.buttonShadow}
-                  accessibilityRole="button"
-                  accessibilityLabel="Sign up"
-                >
-                  <LinearGradient
-                    colors={['#1486E4', '#0AC5CF']}
-                    start={{ x: 0, y: 0.5 }}
-                    end={{ x: 1, y: 0.5 }}
-                    style={styles.signUpButton}
-                  >
-                    <Text style={styles.signUpButtonText}>Sign up</Text>
-                  </LinearGradient>
-                </TouchableOpacity>
+              <Pressable
+                onPress={() => setLicenseVisible(true)}
+                hitSlop={8}
+                style={styles.licenseLinkWrapper}
+              >
+                <Text style={styles.licenseLink}>Read User License Agreement</Text>
+              </Pressable>
 
-                <Pressable
-                  onPress={() => setLicenseVisible(true)}
-                  hitSlop={8}
-                  style={styles.licenseLinkWrapper}
-                >
-                  <Text style={styles.licenseLink}>
-                    Read User License Agreement
-                  </Text>
-                </Pressable>
-              </View>
+              <Button
+                title="View Networking Demo"
+                onPress={() => setShowNetworking(true)}
+                variant="secondary"
+                style={styles.networkingButton}
+              />
             </LinearGradient>
-          </ScrollView>
+          </View>
         </KeyboardAvoidingView>
-      </SafeAreaView>
+      </LinearGradient>
 
       <Modal
         visible={licenseVisible}
@@ -248,191 +180,108 @@ export default function App() {
               accordance with applicable laws and respect our terms of service
               and privacy guidelines.
             </Text>
-            <TouchableOpacity
-              style={styles.modalCloseButton}
+            <Button
+              title="Close"
               onPress={() => setLicenseVisible(false)}
-            >
-              <Text style={styles.modalCloseText}>Close</Text>
-            </TouchableOpacity>
+            />
           </View>
         </View>
       </Modal>
-    </LinearGradient>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  outerBackground: {
+  container: {
     flex: 1,
   },
-  safeArea: {
+  background: {
     flex: 1,
   },
   keyboardView: {
     flex: 1,
   },
-  scrollContent: {
-    flexGrow: 1,
+  content: {
+    flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    paddingHorizontal: 18,
-    paddingVertical: 20,
+    paddingHorizontal: spacing.lg + 2,
   },
   card: {
     width: '100%',
-    maxWidth: 380,
-    minHeight: 680,
+    maxWidth: 400,
     borderRadius: 34,
-    paddingHorizontal: 32,
-    paddingTop: 52,
-    paddingBottom: 34,
-    justifyContent: 'space-between',
-    shadowColor: '#000000',
-    shadowOffset: { width: 0, height: 12 },
-    shadowOpacity: 0.22,
-    shadowRadius: 24,
-    elevation: 12,
-  },
-  topSection: {
-    width: '100%',
+    paddingHorizontal: spacing.xxxl,
+    paddingVertical: 52,
+    ...shadows.card,
   },
   title: {
     fontSize: 38,
     fontWeight: '800',
-    color: '#119CA4',
+    color: colors.primary.main,
     textAlign: 'center',
     marginBottom: 42,
     letterSpacing: 0.4,
   },
   formGroup: {
-    width: '100%',
-    gap: 16,
-  },
-  fieldWrapper: {
-    width: '100%',
-  },
-  input: {
-    width: '100%',
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: '#F1F3F5',
-    paddingHorizontal: 24,
-    fontSize: 15.5,
-    fontWeight: '500',
-    color: '#374151',
-    borderWidth: 1.5,
-    borderColor: 'transparent',
-    shadowColor: '#000000',
-    shadowOffset: { width: 0, height: 3 },
-    shadowOpacity: 0.06,
-    shadowRadius: 6,
-    elevation: 2,
-    ...(Platform.OS === 'web' ? ({ outlineStyle: 'none' } as any) : {}),
-  },
-  inputError: {
-    borderColor: '#EF4444',
-    backgroundColor: '#FEF2F2',
-  },
-  errorText: {
-    color: '#DC2626',
-    fontSize: 12,
-    fontWeight: '500',
-    marginTop: 5,
-    paddingLeft: 18,
+    gap: spacing.lg,
+    marginBottom: spacing.lg,
   },
   successBanner: {
-    marginTop: 20,
-    backgroundColor: '#ECFDF5',
-    borderColor: '#10B981',
+    backgroundColor: colors.success.bg,
+    borderColor: colors.success.border,
     borderWidth: 1,
-    borderRadius: 16,
+    borderRadius: spacing.lg,
     paddingVertical: 10,
-    paddingHorizontal: 16,
+    paddingHorizontal: spacing.lg,
+    marginBottom: spacing.lg,
   },
   successText: {
-    color: '#047857',
-    fontSize: 13.5,
+    color: colors.success.text,
+    fontSize: fontSize.sm + 0.5,
     fontWeight: '600',
     textAlign: 'center',
-  },
-  bottomSection: {
-    width: '100%',
-    alignItems: 'center',
-    marginTop: 40,
-  },
-  buttonShadow: {
-    width: '100%',
-    borderRadius: 27,
-    shadowColor: '#0D9ED8',
-    shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.3,
-    shadowRadius: 12,
-    elevation: 6,
-  },
-  signUpButton: {
-    width: '100%',
-    height: 54,
-    borderRadius: 27,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  signUpButtonText: {
-    color: '#FFFFFF',
-    fontSize: 18,
-    fontWeight: '600',
-    letterSpacing: 0.3,
   },
   licenseLinkWrapper: {
-    marginTop: 18,
+    marginTop: spacing.lg + 2,
+    marginBottom: spacing.sm,
   },
   licenseLink: {
-    color: '#1AA3AB',
-    fontSize: 13,
+    color: colors.primary.main,
+    fontSize: fontSize.sm,
     fontWeight: '500',
     textAlign: 'center',
+  },
+  networkingButton: {
+    marginTop: spacing.sm,
   },
   modalBackdrop: {
     flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.45)',
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 24,
+    padding: spacing.xxl,
   },
   modalCard: {
     width: '100%',
-    maxWidth: 340,
-    backgroundColor: '#FFFFFF',
-    borderRadius: 24,
-    padding: 24,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 0.25,
-    shadowRadius: 20,
-    elevation: 10,
+    maxWidth: 360,
+    backgroundColor: colors.neutral.white,
+    borderRadius: spacing.xxl,
+    padding: spacing.xxxl,
+    ...shadows.card,
   },
   modalTitle: {
-    fontSize: 18,
+    fontSize: fontSize.xl,
     fontWeight: '700',
-    color: '#119CA4',
-    marginBottom: 12,
+    color: colors.primary.main,
+    marginBottom: spacing.md,
     textAlign: 'center',
   },
   modalBody: {
-    fontSize: 14,
+    fontSize: fontSize.base,
     lineHeight: 20,
-    color: '#4B5563',
+    color: colors.neutral.darker,
     textAlign: 'center',
-    marginBottom: 20,
-  },
-  modalCloseButton: {
-    backgroundColor: '#119CA4',
-    borderRadius: 20,
-    paddingVertical: 10,
-    alignItems: 'center',
-  },
-  modalCloseText: {
-    color: '#FFFFFF',
-    fontSize: 15,
-    fontWeight: '600',
+    marginBottom: spacing.xl,
   },
 });

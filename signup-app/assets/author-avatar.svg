@@ -1,0 +1,52 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coreBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061826" />
+      <stop offset="55%" stop-color="#0A3A5C" />
+      <stop offset="100%" stop-color="#0B7BA3" />
+    </linearGradient>
+
+    <linearGradient id="outerArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#1486E4" />
+      <stop offset="100%" stop-color="#0AC5CF" />
+    </linearGradient>
+
+    <linearGradient id="monoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Soft Halo -->
+  <circle cx="90" cy="90" r="88" fill="url(#halo)" />
+
+  <!-- Outer Rotating Dashed Ring -->
+  <circle cx="90" cy="90" r="78" stroke="url(#outerArc)" stroke-width="3" stroke-dasharray="18 10" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 90 90" to="360 90 90" dur="14s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Inner Counter-Rotating Thin Ring -->
+  <circle cx="90" cy="90" r="69" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 14" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="360 90 90" to="0 90 90" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Core Circle -->
+  <circle cx="90" cy="90" r="60" fill="url(#coreBg)" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Crisp Monogram -->
+  <text x="90" y="106" text-anchor="middle" fill="url(#monoGrad)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="2">
+    AM
+  </text>
+
+  <!-- Status Dot -->
+  <circle cx="132" cy="132" r="9" fill="#061826" />
+  <circle cx="132" cy="132" r="5.5" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+</svg>
