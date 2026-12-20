@@ -2,15 +2,19 @@
 
 <img src="assets/hero-banner.svg" alt="Sign Up UI App Banner" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=⚡+Crafted+with+React+Native+%2B+Expo+SDK+58;🛡️+Instant+Email%2C+Password+%26+Match+Validation;🌐+Live+GitHub+User+API+Powered+by+Axios;🎨+Reusable+Themed+Components+in+TypeScript" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=⚡+Crafted+with+React+Native+%2B+Expo+SDK+58;🛡️+Instant+Email%2C+Password+%26+Match+Validation;🌐+Live+GitHub+User+API+Powered+by+Axios;🎨+Reusable+Themed+Components+in+TypeScript" alt="Typing SVG" />
+  </a>
+</p>
 
-<img src="https://img.shields.io/badge/React_Native-0.88-061826?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React Native" />
-<img src="https://img.shields.io/badge/Expo-SDK_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-<img src="https://img.shields.io/badge/TypeScript-6.0-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Axios-1.22-0E8FB8?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
-<img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-0AC5CF?style=for-the-badge" alt="Platforms" />
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-0.88-061826?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-SDK_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/TypeScript-6.0-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Axios-1.22-0E8FB8?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-0AC5CF?style=for-the-badge" alt="Platforms" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="Divider" />
 
@@ -83,25 +87,21 @@
 
 <table>
   <tr>
-    <th align="left" width="55%">✅ Form Validation · <a href="./utils/validation.ts"><code>utils/validation.ts</code></a></th>
-    <th align="left" width="45%">🌐 GitHub API · <a href="./services/api.ts"><code>services/api.ts</code></a></th>
+    <th align="left" width="56%">✅ Form Validation · <a href="./utils/validation.ts"><code>utils/validation.ts</code></a></th>
+    <th align="left" width="44%">🌐 GitHub API · <a href="./services/api.ts"><code>services/api.ts</code></a></th>
   </tr>
   <tr>
-    <td valign="top">
-
-- 📧 **e-mail** — Valid email format (`Please enter a valid e-mail address.`)
-- 🔒 **password** — Minimum **6 chars** (`Password must be at least 6 characters.`)
-- 🔁 **repeat password** — Must match (`Passwords do not match.`)
-- ⚡ Triggers live on **blur**, **change**, and **submit**.
-
+    <td valign="top" align="left">
+      <p>📧 <strong>e-mail</strong> — Valid email format regex<br/><sub><code>Please enter a valid e-mail address.</code></sub></p>
+      <p>🔒 <strong>password</strong> — Minimum <strong>6 characters</strong><br/><sub><code>Password must be at least 6 characters.</code></sub></p>
+      <p>🔁 <strong>repeat password</strong> — Exact match check<br/><sub><code>Passwords do not match.</code></sub></p>
+      <p>⚡ <strong>Live trigger:</strong> on blur, change &amp; submit</p>
     </td>
-    <td valign="top">
-
-- 🔗 **Base URL:** `https://api.github.com`
-- 📡 **Endpoint:** `GET /users/{userId}`
-- ⏱️ **Timeout:** `10,000 ms`
-- 🔁 **UX States:** Loading · Typed `ApiError` · Retry
-
+    <td valign="top" align="left">
+      <p>🔗 <strong>Base URL</strong><br/><sub><code>https://api.github.com</code></sub></p>
+      <p>📡 <strong>Endpoint</strong><br/><sub><code>GET /users/{userId}</code></sub></p>
+      <p>⏱️ <strong>Timeout</strong><br/><sub><code>10,000 ms</code></sub></p>
+      <p>🔁 <strong>UX States:</strong> Loading · Typed <code>ApiError</code> · Retry</p>
     </td>
   </tr>
 </table>
@@ -132,17 +132,15 @@ npx tsc --noEmit
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-![React Native](https://img.shields.io/badge/React_Native-0.88-061826?style=for-the-badge&logo=react&logoColor=22D3EE)
-![Expo](https://img.shields.io/badge/Expo-SDK_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-6.0-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-19.3-0E8FB8?style=for-the-badge&logo=react&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-1.22-0AC5CF?style=for-the-badge&logo=axios&logoColor=white)
-![Expo Linear Gradient](https://img.shields.io/badge/Linear_Gradient-Expo-0A7BB3?style=for-the-badge&logo=expo&logoColor=white)
-![React Native Web](https://img.shields.io/badge/React_Native_Web-0.21-1486E4?style=for-the-badge&logo=react&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-061826?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo_58-0A3A5C?style=for-the-badge&logo=expo&logoColor=white" alt="Expo 58" />
+  <img src="https://img.shields.io/badge/TypeScript-0B7BA3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React_19-0E8FB8?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/Axios-0AC5CF?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/Gradient-0A7BB3?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Linear Gradient" />
+  <img src="https://img.shields.io/badge/Web-1486E4?style=for-the-badge&logo=react&logoColor=white" alt="React Native Web" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="Divider" />
 
