@@ -83,30 +83,15 @@
 
 ## 🛡️ Validation & API
 
-<div align="center">
+| 📧 Field | ✅ Rule | ⚠️ Error Message |
+| :--- | :--- | :--- |
+| **e-mail** | Valid format regex | `Please enter a valid e-mail address.` |
+| **password** | Min `6` characters | `Password must be at least 6 characters.` |
+| **repeat password** | Matches `password` | `Passwords do not match.` |
 
-<table>
-  <tr>
-    <th align="left" width="56%">✅ Form Validation · <a href="./utils/validation.ts"><code>utils/validation.ts</code></a></th>
-    <th align="left" width="44%">🌐 GitHub API · <a href="./services/api.ts"><code>services/api.ts</code></a></th>
-  </tr>
-  <tr>
-    <td valign="top" align="left">
-      <p>📧 <strong>e-mail</strong> — Valid email format regex<br/><sub><code>Please enter a valid e-mail address.</code></sub></p>
-      <p>🔒 <strong>password</strong> — Minimum <strong>6 characters</strong><br/><sub><code>Password must be at least 6 characters.</code></sub></p>
-      <p>🔁 <strong>repeat password</strong> — Exact match check<br/><sub><code>Passwords do not match.</code></sub></p>
-      <p>⚡ <strong>Live trigger:</strong> on blur, change &amp; submit</p>
-    </td>
-    <td valign="top" align="left">
-      <p>🔗 <strong>Base URL</strong><br/><sub><code>https://api.github.com</code></sub></p>
-      <p>📡 <strong>Endpoint</strong><br/><sub><code>GET /users/{userId}</code></sub></p>
-      <p>⏱️ <strong>Timeout</strong><br/><sub><code>10,000 ms</code></sub></p>
-      <p>🔁 <strong>UX States:</strong> Loading · Typed <code>ApiError</code> · Retry</p>
-    </td>
-  </tr>
-</table>
-
-</div>
+| 🌐 Base URL | 📡 Endpoint | ⏱️ Timeout | 🔁 States |
+| :--- | :--- | :--- | :--- |
+| `https://api.github.com` | `GET /users/{userId}` | `10s` | Loading · Error · Retry |
 
 <img src="assets/divider.svg" width="100%" alt="Divider" />
 
