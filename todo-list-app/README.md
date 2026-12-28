@@ -4,17 +4,15 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=7F8AE6&center=true&vCenter=true&width=760&lines=⚡+Crafted+with+React+Native+%2B+Expo+SDK+58;🗂️+Smart+Lists%2C+Nested+Steps+%26+Auto-Archiving;📅+Interactive+Calendar+%26+Task+Details+Panel;🛡️+Salted+SHA-256+Auth+%26+Real-Time+Redux+Sync" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=7F8AE6&center=true&vCenter=true&width=760&height=34&lines=⚡+Crafted+with+React+Native+%2B+Expo+SDK+58;🗂️+Smart+Lists%2C+Nested+Steps+%26+Auto-Archiving;📅+Interactive+Calendar+%26+Task+Details+Panel;🛡️+Salted+SHA-256+Auth+%26+Real-Time+Redux+Sync" alt="Typing SVG" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-0.88-1c1f29?style=for-the-badge&logo=react&logoColor=7F8AE6" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-SDK_58-222630?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-2.17-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Axios-1.23-64A6A6?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
-  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web-7F8AE6?style=for-the-badge" alt="Platforms" />
+  <br />
+  <img src="https://img.shields.io/badge/React_Native-0.88-1c1f29?style=for-the-badge&logo=react&logoColor=7F8AE6" height="25" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-58-222630?style=for-the-badge&logo=expo&logoColor=white" height="25" alt="Expo" />
+  <img src="https://img.shields.io/badge/TypeScript-6.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="25" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Redux-2.17-764ABC?style=for-the-badge&logo=redux&logoColor=white" height="25" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Axios-1.23-64A6A6?style=for-the-badge&logo=axios&logoColor=white" height="25" alt="Axios" />
+  <img src="https://img.shields.io/badge/Android%20%7C%20iOS%20%7C%20Web-7F8AE6?style=for-the-badge" height="25" alt="Platforms" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="Divider" />
