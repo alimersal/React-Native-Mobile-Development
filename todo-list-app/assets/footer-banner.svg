@@ -1,0 +1,67 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14161b" />
+      <stop offset="50%" stop-color="#1c1f29" />
+      <stop offset="100%" stop-color="#222634" />
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7f8ae6" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#64a6a6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#d1929f" stop-opacity="0.28" />
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64a6a6" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#7f8ae6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#7aa889" stop-opacity="0.22" />
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect width="1200" height="120" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="120" fill="url(#fbg)" />
+
+    <!-- Animated Wave 1 -->
+    <path fill="url(#wave1)">
+      <animate
+        attributeName="d"
+        dur="9s"
+        repeatCount="indefinite"
+        values="
+          M0,66 C200,36 400,96 600,66 C800,36 1000,96 1200,66 L1200,120 L0,120 Z;
+          M0,56 C200,96 400,36 600,56 C800,86 1000,36 1200,56 L1200,120 L0,120 Z;
+          M0,66 C200,36 400,96 600,66 C800,36 1000,96 1200,66 L1200,120 L0,120 Z
+        "
+      />
+    </path>
+
+    <!-- Animated Wave 2 -->
+    <path fill="url(#wave2)">
+      <animate
+        attributeName="d"
+        dur="11s"
+        repeatCount="indefinite"
+        values="
+          M0,80 C260,104 500,52 760,80 C980,102 1100,62 1200,80 L1200,120 L0,120 Z;
+          M0,74 C260,48 500,104 760,74 C980,48 1100,96 1200,74 L1200,120 L0,120 Z;
+          M0,80 C260,104 500,52 760,80 C980,102 1100,62 1200,80 L1200,120 L0,120 Z
+        "
+      />
+    </path>
+
+    <!-- Footer Text -->
+    <text x="600" y="54" text-anchor="middle" fill="#e6e9f2" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+      ⭐ If you found this project useful, feel free to leave a star!
+    </text>
+    <text x="600" y="80" text-anchor="middle" fill="#9ba1b0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13">
+      Built with React Native · Expo SDK 58 · TypeScript · Redux Toolkit · by Ali Mersal
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="15.25" stroke="#32374a" stroke-width="1.5" />
+  </g>
+</svg>

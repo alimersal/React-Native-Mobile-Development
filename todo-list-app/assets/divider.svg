@@ -1,0 +1,41 @@
+<svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7f8ae6" stop-opacity="0" />
+      <stop offset="30%" stop-color="#7f8ae6" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#64a6a6" stop-opacity="1" />
+      <stop offset="70%" stop-color="#d1929f" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#7f8ae6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7f8ae6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e4e7ff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#64a6a6" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base line -->
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#lineGrad)" stroke-width="2" />
+
+  <!-- Animated traveling light pulse -->
+  <rect x="-260" y="10.5" width="260" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)">
+    <animate attributeName="x" from="-260" to="1200" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Center diamond node -->
+  <g transform="translate(600, 12)">
+    <rect x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" fill="#1c1c1e" stroke="#9ca6f2" stroke-width="1.6" />
+    <circle r="2" fill="#64a6a6">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

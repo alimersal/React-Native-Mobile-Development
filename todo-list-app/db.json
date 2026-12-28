@@ -1,0 +1,246 @@
+{
+  "users": [
+    {
+      "name": "Ali Mersal",
+      "email": "ali.m.mersal@gmail.com",
+      "passwordHash": "5873a99743ae34591771230eb38bf03ec2d176b3355d4f5e9e4a29ddae3114e8",
+      "passwordSalt": "ae610484b022130a",
+      "id": 1
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Study English",
+      "list": "Today",
+      "done": false,
+      "important": true,
+      "assignedToMe": false,
+      "flagged": false,
+      "priority": "high",
+      "dueDate": "2026-12-29",
+      "notes": "Focus on speaking practice, vocabulary review, and reading one short article.",
+      "createdAt": "2026-12-28T23:01:24.978Z",
+      "subtasks": [
+        {
+          "id": "s1-1",
+          "title": "Read Books (20 mins)",
+          "done": true
+        },
+        {
+          "id": "s1-2",
+          "title": "Practice 15 new words",
+          "done": true
+        },
+        {
+          "id": "s1-3",
+          "title": "Watch 1 listening video",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Finish React Native To Do assignment",
+      "list": "Today",
+      "done": false,
+      "important": true,
+      "assignedToMe": true,
+      "flagged": false,
+      "priority": "high",
+      "dueDate": "2026-12-29",
+      "notes": "Double check Redux Toolkit state updates, validation rules, and Calendar view before submitting.",
+      "createdAt": "2026-12-28T21:30:00.000Z",
+      "subtasks": [
+        {
+          "id": "s2-1",
+          "title": "Test Sign Up & Log In validation",
+          "done": true
+        },
+        {
+          "id": "s2-2",
+          "title": "Check Task Info panel on mobile width",
+          "done": false
+        },
+        {
+          "id": "s2-3",
+          "title": "Record demo video",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Reply to bootcamp mentor email",
+      "list": "Today",
+      "done": false,
+      "important": false,
+      "assignedToMe": true,
+      "flagged": true,
+      "priority": "medium",
+      "dueDate": "2026-12-30",
+      "notes": "Send GitHub repository link and ask for feedback on folder structure.",
+      "createdAt": "2026-12-28T20:15:00.000Z",
+      "subtasks": []
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "title": "Buy groceries for the week",
+      "list": "Today",
+      "done": false,
+      "important": false,
+      "assignedToMe": false,
+      "flagged": false,
+      "priority": "low",
+      "dueDate": "2026-12-30",
+      "notes": "Keep it healthy.",
+      "createdAt": "2026-12-28T19:00:00.000Z",
+      "subtasks": [
+        {
+          "id": "s4-1",
+          "title": "Milk & Eggs",
+          "done": false
+        },
+        {
+          "id": "s4-2",
+          "title": "Fruit & Vegetables",
+          "done": false
+        },
+        {
+          "id": "s4-3",
+          "title": "Coffee beans",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "title": "Morning workout session",
+      "list": "Today",
+      "done": true,
+      "important": false,
+      "assignedToMe": false,
+      "flagged": false,
+      "priority": "medium",
+      "dueDate": "2026-12-29",
+      "notes": "30 min cardio + stretching.",
+      "createdAt": "2026-12-28T18:00:00.000Z",
+      "subtasks": []
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "title": "Review TypeScript generics notes",
+      "list": "Yesterday",
+      "done": false,
+      "important": true,
+      "assignedToMe": true,
+      "flagged": false,
+      "priority": "medium",
+      "dueDate": "2026-12-28",
+      "notes": "Focus on utility types (Partial, Omit, Pick) used in Redux thunks.",
+      "createdAt": "2026-12-27T15:00:00.000Z",
+      "subtasks": [
+        {
+          "id": "s6-1",
+          "title": "Read Partial & Omit docs",
+          "done": true
+        },
+        {
+          "id": "s6-2",
+          "title": "Write 2 practice examples",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "userId": 1,
+      "title": "Follow up on internship confirmation email",
+      "list": "Yesterday",
+      "done": false,
+      "important": false,
+      "assignedToMe": false,
+      "flagged": true,
+      "priority": "high",
+      "dueDate": "2026-12-31",
+      "notes": "Flagged from inbox so it doesn't get missed.",
+      "createdAt": "2026-12-27T12:00:00.000Z",
+      "subtasks": []
+    },
+    {
+      "id": 8,
+      "userId": 1,
+      "title": "Organize VS Code extensions & shortcuts",
+      "list": "Yesterday",
+      "done": true,
+      "important": false,
+      "assignedToMe": false,
+      "flagged": false,
+      "priority": "low",
+      "notes": "Enabled Prettier format-on-save.",
+      "createdAt": "2026-12-27T10:30:00.000Z",
+      "subtasks": []
+    },
+    {
+      "id": 9,
+      "userId": 1,
+      "title": "Set up Expo & json-server project",
+      "list": "History",
+      "done": true,
+      "important": false,
+      "assignedToMe": true,
+      "flagged": false,
+      "priority": "high",
+      "dueDate": "2026-12-25",
+      "notes": "Installed Redux Toolkit, Axios, and Expo Vector Icons.",
+      "createdAt": "2026-12-25T14:00:00.000Z",
+      "subtasks": [
+        {
+          "id": "s9-1",
+          "title": "Initialize Expo TypeScript template",
+          "done": true
+        },
+        {
+          "id": "s9-2",
+          "title": "Configure json-server on port 3000",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "userId": 1,
+      "title": "Prepare monthly budget spreadsheet",
+      "list": "History",
+      "done": false,
+      "important": false,
+      "assignedToMe": false,
+      "flagged": true,
+      "priority": "medium",
+      "dueDate": "2027-01-02",
+      "notes": "Include subscriptions, courses, and savings goal.",
+      "createdAt": "2026-12-24T09:00:00.000Z",
+      "subtasks": []
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "title": "Design dark theme color palette",
+      "list": "History",
+      "done": true,
+      "important": true,
+      "assignedToMe": false,
+      "flagged": false,
+      "priority": "low",
+      "notes": "Matched Microsoft To Do dark slate & periwinkle theme.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "subtasks": []
+    }
+  ]
+}
