@@ -1,0 +1,17 @@
+export default {
+  outerBg: '#ECEEF2',
+  bg: '#F9F9FB',
+  white: '#FFFFFF',
+  border: '#ECEEF2',
+  text: '#313234',
+  textMuted: '#8E8E93',
+  textLight: '#CDCDCD',
+  primary: '#F5CA48',
+  primaryDark: '#E5B732',
+  secondary: '#F26C68',
+  price: '#E4723C',
+  success: '#22C55E',
+  successLight: '#DCFCE7',
+  danger: '#EF4444',
+  black: '#111214',
+};

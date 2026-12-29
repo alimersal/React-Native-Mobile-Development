@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="ringA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5CA48"/>
+      <stop offset="100%" stop-color="#E4723C"/>
+    </linearGradient>
+    <linearGradient id="ringB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F26C68"/>
+      <stop offset="100%" stop-color="#F5CA48"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="68" fill="#1F2124"/>
+
+  <circle cx="80" cy="80" r="68" fill="none" stroke="url(#ringA)" stroke-width="4" stroke-dasharray="110 28">
+    <animateTransform attributeName="transform" type="rotate" from="0 80 80" to="360 80 80" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="80" cy="80" r="56" fill="none" stroke="url(#ringB)" stroke-width="2.5" stroke-dasharray="48 22" opacity="0.85">
+    <animateTransform attributeName="transform" type="rotate" from="360 80 80" to="0 80 80" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="80" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="1">AM</text>
+  <rect x="60" y="102" width="40" height="3" rx="1.5" fill="url(#ringA)"/>
+</svg>
